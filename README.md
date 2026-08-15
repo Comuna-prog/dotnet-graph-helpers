@@ -14,7 +14,7 @@ Every helper takes an `IHttpTransport` as a dependency so tests can inject a fak
 ## What it is not
 
 - Not a full Microsoft Graph SDK. Use `Microsoft.Graph` or MSAL for authentication and full API coverage.
-- Not opinionated about auth. You pass an already-authenticated transport (client credentials, delegated OAuth, device code — all work).
+- Not opinionated about auth. You pass an already-authenticated transport (client credentials, delegated OAuth, device code, all work).
 
 ## Requirements
 
